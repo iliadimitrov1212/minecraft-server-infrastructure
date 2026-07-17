@@ -1,0 +1,8 @@
+
+[Unit]
+Description=Back up the Minecraft server
+After=local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/minecraft-backup
