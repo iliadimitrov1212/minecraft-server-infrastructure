@@ -1,0 +1,27 @@
+
+# Example configuration for a small private Paper server.
+
+# This is not the live server.properties file.
+
+motd=Private Paper Server
+difficulty=normal
+gamemode=survival
+
+max-players=10
+view-distance=8
+simulation-distance=6
+
+pvp=true
+spawn-protection=0
+
+white-list=true
+enforce-whitelist=true
+online-mode=true
+
+enable-rcon=false
+enable-query=false
+
+server-port=25565
+
+# Leave this blank. This is not where a public IP goes.
+server-ip=

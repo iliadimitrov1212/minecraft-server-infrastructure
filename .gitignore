@@ -1,0 +1,38 @@
+
+# Minecraft worlds
+world/
+world_nether/
+world_the_end/
+world_*/
+
+# Runtime data
+logs/
+backups/
+cache/
+libraries/
+versions/
+crash-reports/
+
+# Downloaded programs and archives
+plugins/
+*.jar
+*.tar.gz
+*.tgz
+*.zip
+*.log
+
+# Live server configuration and player data
+server.properties
+eula.txt
+usercache.json
+ops.json
+whitelist.json
+banned-players.json
+banned-ips.json
+
+# Secrets
+.env
+*.key
+*.pem
+credentials*
+secrets*
